@@ -1,0 +1,1746 @@
+[
+  {
+    "ruleId": "source-map-src-视频同步文稿-天-全集-1版可打印-pdf",
+    "sourceId": "src-视频同步文稿-天-全集-1版可打印-pdf",
+    "relativePath": "【视频同步文稿】天-全集（1版可打印）.pdf",
+    "category": "PDF",
+    "status": "extracted",
+    "reason": "可尝试使用 pdf-parse 抽取文字",
+    "size": 2351043,
+    "sourceExcerpt": "PDF资料，状态：extracted；可尝试使用 pdf-parse 抽取文字",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-视频同步文稿-天-全集-2版-pdf",
+    "sourceId": "src-视频同步文稿-天-全集-2版-pdf",
+    "relativePath": "【视频同步文稿】天-全集（2版）.pdf",
+    "category": "PDF",
+    "status": "failed",
+    "reason": "文件大小 105357160 超过默认抽取上限 31457280，已保留索引；可调高 TIANJI_MAX_EXTRACT_MB 后重试",
+    "size": 105357160,
+    "sourceExcerpt": "PDF资料，状态：failed；文件大小 105357160 超过默认抽取上限 31457280，已保留索引；可调高 TIANJI_MAX_EXTRACT_MB 后重试",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-文字记录PDF-补充案例图片-倪师紫微斗数案例资料-doc",
+    "sourceId": "src-文字记录PDF-补充案例图片-倪师紫微斗数案例资料-doc",
+    "relativePath": "【文字记录PDF+补充案例图片】倪师紫微斗数案例资料.doc",
+    "category": "Word",
+    "status": "extracted",
+    "reason": "可尝试使用 LibreOffice 转换为文本",
+    "size": 4949284,
+    "sourceExcerpt": "Word资料，状态：extracted；可尝试使用 LibreOffice 转换为文本",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-00-天纪听课笔记-pdf",
+    "sourceId": "src-00-天纪听课笔记-pdf",
+    "relativePath": "00 天纪听课笔记.pdf",
+    "category": "PDF",
+    "status": "extracted",
+    "reason": "可尝试使用 pdf-parse 抽取文字",
+    "size": 352649,
+    "sourceExcerpt": "PDF资料，状态：extracted；可尝试使用 pdf-parse 抽取文字",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-01-天机道听课笔记-doc",
+    "sourceId": "src-01-天机道笔记及资料-01-天机道听课笔记-doc",
+    "relativePath": "01 天机道笔记及资料\\01 天机道听课笔记.doc",
+    "category": "Word",
+    "status": "extracted",
+    "reason": "可尝试使用 LibreOffice 转换为文本",
+    "size": 134144,
+    "sourceExcerpt": "Word资料，状态：extracted；可尝试使用 LibreOffice 转换为文本",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-02-倪海厦-天纪-天机道-听课笔记-精彩绝伦-pdf",
+    "sourceId": "src-01-天机道笔记及资料-02-倪海厦-天纪-天机道-听课笔记-精彩绝伦-pdf",
+    "relativePath": "01 天机道笔记及资料\\02 倪海厦-天纪-天机道-听课笔记，精彩绝伦.pdf",
+    "category": "PDF",
+    "status": "extracted",
+    "reason": "可尝试使用 pdf-parse 抽取文字",
+    "size": 352649,
+    "sourceExcerpt": "PDF资料，状态：extracted；可尝试使用 pdf-parse 抽取文字",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-03天纪视频中真实案例集合-2-1-png",
+    "sourceId": "src-01-天机道笔记及资料-03天纪视频中真实案例集合-2-1-png",
+    "relativePath": "01 天机道笔记及资料\\03天纪视频中真实案例集合\\2-1.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 243306,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-03天纪视频中真实案例集合-2-2-png",
+    "sourceId": "src-01-天机道笔记及资料-03天纪视频中真实案例集合-2-2-png",
+    "relativePath": "01 天机道笔记及资料\\03天纪视频中真实案例集合\\2-2.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 630739,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-03天纪视频中真实案例集合-2-3-png",
+    "sourceId": "src-01-天机道笔记及资料-03天纪视频中真实案例集合-2-3-png",
+    "relativePath": "01 天机道笔记及资料\\03天纪视频中真实案例集合\\2-3.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 230392,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-03天纪视频中真实案例集合-2-4-png",
+    "sourceId": "src-01-天机道笔记及资料-03天纪视频中真实案例集合-2-4-png",
+    "relativePath": "01 天机道笔记及资料\\03天纪视频中真实案例集合\\2-4.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 232304,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-03天纪视频中真实案例集合-2-5-png",
+    "sourceId": "src-01-天机道笔记及资料-03天纪视频中真实案例集合-2-5-png",
+    "relativePath": "01 天机道笔记及资料\\03天纪视频中真实案例集合\\2-5.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 574982,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-03天纪视频中真实案例集合-2-6-png",
+    "sourceId": "src-01-天机道笔记及资料-03天纪视频中真实案例集合-2-6-png",
+    "relativePath": "01 天机道笔记及资料\\03天纪视频中真实案例集合\\2-6.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 203421,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-03天纪视频中真实案例集合-2-7-png",
+    "sourceId": "src-01-天机道笔记及资料-03天纪视频中真实案例集合-2-7-png",
+    "relativePath": "01 天机道笔记及资料\\03天纪视频中真实案例集合\\2-7.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 461793,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-03天纪视频中真实案例集合-2-8-png",
+    "sourceId": "src-01-天机道笔记及资料-03天纪视频中真实案例集合-2-8-png",
+    "relativePath": "01 天机道笔记及资料\\03天纪视频中真实案例集合\\2-8.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 505390,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-03天纪视频中真实案例集合-3-1-png",
+    "sourceId": "src-01-天机道笔记及资料-03天纪视频中真实案例集合-3-1-png",
+    "relativePath": "01 天机道笔记及资料\\03天纪视频中真实案例集合\\3-1.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 524108,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-03天纪视频中真实案例集合-4-1-png",
+    "sourceId": "src-01-天机道笔记及资料-03天纪视频中真实案例集合-4-1-png",
+    "relativePath": "01 天机道笔记及资料\\03天纪视频中真实案例集合\\4-1.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 147781,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-03天纪视频中真实案例集合-4-2-png",
+    "sourceId": "src-01-天机道笔记及资料-03天纪视频中真实案例集合-4-2-png",
+    "relativePath": "01 天机道笔记及资料\\03天纪视频中真实案例集合\\4-2.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 277492,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-03天纪视频中真实案例集合-4-3-png",
+    "sourceId": "src-01-天机道笔记及资料-03天纪视频中真实案例集合-4-3-png",
+    "relativePath": "01 天机道笔记及资料\\03天纪视频中真实案例集合\\4-3.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 213682,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-03天纪视频中真实案例集合-5-1-png",
+    "sourceId": "src-01-天机道笔记及资料-03天纪视频中真实案例集合-5-1-png",
+    "relativePath": "01 天机道笔记及资料\\03天纪视频中真实案例集合\\5-1.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 512771,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-03天纪视频中真实案例集合-aaa-png",
+    "sourceId": "src-01-天机道笔记及资料-03天纪视频中真实案例集合-aaa-png",
+    "relativePath": "01 天机道笔记及资料\\03天纪视频中真实案例集合\\aaa.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 491347,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-03天纪视频中真实案例集合-bbb-png",
+    "sourceId": "src-01-天机道笔记及资料-03天纪视频中真实案例集合-bbb-png",
+    "relativePath": "01 天机道笔记及资料\\03天纪视频中真实案例集合\\bbb.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 463356,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-03天纪视频中真实案例集合-ccc-png",
+    "sourceId": "src-01-天机道笔记及资料-03天纪视频中真实案例集合-ccc-png",
+    "relativePath": "01 天机道笔记及资料\\03天纪视频中真实案例集合\\ccc.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 725405,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-03天纪视频中真实案例集合-ddd-png",
+    "sourceId": "src-01-天机道笔记及资料-03天纪视频中真实案例集合-ddd-png",
+    "relativePath": "01 天机道笔记及资料\\03天纪视频中真实案例集合\\ddd.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 813820,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-河图洛书先后天八卦-jpeg",
+    "sourceId": "src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-河图洛书先后天八卦-jpeg",
+    "relativePath": "01 天机道笔记及资料\\04 天纪视频中的面相+手+河图\\河图洛书先后天八卦.jpeg",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 94332,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-流年气运-jpeg",
+    "sourceId": "src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-流年气运-jpeg",
+    "relativePath": "01 天机道笔记及资料\\04 天纪视频中的面相+手+河图\\流年气运.jpeg",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 136478,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-面部十二宫-jpeg",
+    "sourceId": "src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-面部十二宫-jpeg",
+    "relativePath": "01 天机道笔记及资料\\04 天纪视频中的面相+手+河图\\面部十二宫.jpeg",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 763571,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-面相圖片1-jpg",
+    "sourceId": "src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-面相圖片1-jpg",
+    "relativePath": "01 天机道笔记及资料\\04 天纪视频中的面相+手+河图\\面相圖片1.jpg",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 116428,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-面相圖片2-jpg",
+    "sourceId": "src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-面相圖片2-jpg",
+    "relativePath": "01 天机道笔记及资料\\04 天纪视频中的面相+手+河图\\面相圖片2.jpg",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 77751,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-面相圖片3-jpg",
+    "sourceId": "src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-面相圖片3-jpg",
+    "relativePath": "01 天机道笔记及资料\\04 天纪视频中的面相+手+河图\\面相圖片3.jpg",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 106036,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-面相圖片4-jpg",
+    "sourceId": "src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-面相圖片4-jpg",
+    "relativePath": "01 天机道笔记及资料\\04 天纪视频中的面相+手+河图\\面相圖片4.jpg",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 78492,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-面相圖片5-jpg",
+    "sourceId": "src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-面相圖片5-jpg",
+    "relativePath": "01 天机道笔记及资料\\04 天纪视频中的面相+手+河图\\面相圖片5.jpg",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 73723,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-面相圖片6-jpg",
+    "sourceId": "src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-面相圖片6-jpg",
+    "relativePath": "01 天机道笔记及资料\\04 天纪视频中的面相+手+河图\\面相圖片6.jpg",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 87476,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-手对应八卦位置-jpeg",
+    "sourceId": "src-01-天机道笔记及资料-04-天纪视频中的面相-手-河图-手对应八卦位置-jpeg",
+    "relativePath": "01 天机道笔记及资料\\04 天纪视频中的面相+手+河图\\手对应八卦位置.jpeg",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 101065,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微19-紫微星在子-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微19-紫微星在子-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微19：紫微星在子.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 168514,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微21-紫薇星在丑宫-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微21-紫薇星在丑宫-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微21：紫薇星在丑宫.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 166751,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微22-紫微星在寅宫-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微22-紫微星在寅宫-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微22：紫微星在寅宫.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 254473,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微23-紫微星在卯宫-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微23-紫微星在卯宫-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微23：紫微星在卯宫.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 248527,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微24-紫微星在辰宫-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微24-紫微星在辰宫-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微24：紫微星在辰宫.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 250928,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微25-紫微星在巳宫-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微25-紫微星在巳宫-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微25：紫微星在巳宫.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 251470,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微26-紫微星在午宫1-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微26-紫微星在午宫1-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微26：紫微星在午宫1.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 254694,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微27-紫微星在未宫-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微27-紫微星在未宫-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微27：紫微星在未宫.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 255000,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微28-紫微星在申宫-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微28-紫微星在申宫-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微28：紫微星在申宫.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 249626,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微29-紫微星在酉宫-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微29-紫微星在酉宫-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微29：紫微星在酉宫.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 249960,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微30-紫微星在戌宫-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微30-紫微星在戌宫-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微30：紫微星在戌宫.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 254681,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微31-紫微星在亥宫-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微31-紫微星在亥宫-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微31：紫微星在亥宫.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 241723,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微32-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微32-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微32.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 255567,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微34-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微34-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微34.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 249462,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微35-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微35-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微35.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 254382,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微36-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微36-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微36.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 213078,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微37-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微37-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微37.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 212620,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微38-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微38-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微38.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 212496,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微39-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微39-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微39.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 214565,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微40-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微40-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微40.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 211209,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微41-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微41-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微41.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 211467,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微42-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微42-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微42.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 212344,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微43-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微43-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微43.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 210608,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微44-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微44-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微44.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 213031,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微45-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微45-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微45.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 215455,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微46-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微46-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微46.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 213529,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微47-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微47-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微47.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 213979,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微48-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微48-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微48.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 214988,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微50-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微50-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微50.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 213942,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微51-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微51-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微51.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 212851,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微52-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微52-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微52.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 211879,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微53-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微53-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微53.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 212119,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微54-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微54-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微54.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 214038,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微55-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微55-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微55.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 212065,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微56-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微56-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微56.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 213089,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微57-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微57-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微57.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 214614,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微58-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微58-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微58.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 212746,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微59-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微59-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微59.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 215350,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微60-png",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-紫微60-png",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\紫微60.png",
+    "category": "图片",
+    "status": "index-only",
+    "reason": "图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "size": 215168,
+    "sourceExcerpt": "图片资料，状态：index-only；图片资料仅索引；默认不做 OCR，也不上传第三方服务",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-05-紫微案例对应命盘图-courgette-log",
+    "sourceId": "src-01-天机道笔记及资料-05-紫微案例对应命盘图-courgette-log",
+    "relativePath": "01 天机道笔记及资料\\05 紫微案例对应命盘图\\courgette.log",
+    "category": "日志",
+    "status": "index-only",
+    "reason": "日志文件仅索引",
+    "size": 0,
+    "sourceExcerpt": "日志资料，状态：index-only；日志文件仅索引",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-06-倪海厦天纪学习笔记-pdf",
+    "sourceId": "src-01-天机道笔记及资料-06-倪海厦天纪学习笔记-pdf",
+    "relativePath": "01 天机道笔记及资料\\06 倪海厦天纪学习笔记.pdf",
+    "category": "PDF",
+    "status": "extracted",
+    "reason": "可尝试使用 pdf-parse 抽取文字",
+    "size": 6281150,
+    "sourceExcerpt": "PDF资料，状态：extracted；可尝试使用 pdf-parse 抽取文字",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-07-天纪紫微斗数笔记详细有图版-doc",
+    "sourceId": "src-01-天机道笔记及资料-07-天纪紫微斗数笔记详细有图版-doc",
+    "relativePath": "01 天机道笔记及资料\\07 天纪紫微斗数笔记详细有图版.doc",
+    "category": "Word",
+    "status": "extracted",
+    "reason": "可尝试使用 LibreOffice 转换为文本",
+    "size": 4989440,
+    "sourceExcerpt": "Word资料，状态：extracted；可尝试使用 LibreOffice 转换为文本",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-4六神吉凶诀-doc",
+    "sourceId": "src-01-天机道笔记及资料-4六神吉凶诀-doc",
+    "relativePath": "01 天机道笔记及资料\\4六神吉凶诀.doc",
+    "category": "Word",
+    "status": "extracted",
+    "reason": "可尝试使用 LibreOffice 转换为文本",
+    "size": 51712,
+    "sourceExcerpt": "Word资料，状态：extracted；可尝试使用 LibreOffice 转换为文本",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-六神释义及六神在占卜中的运用-doc",
+    "sourceId": "src-01-天机道笔记及资料-六神释义及六神在占卜中的运用-doc",
+    "relativePath": "01 天机道笔记及资料\\六神释义及六神在占卜中的运用.doc",
+    "category": "Word",
+    "status": "extracted",
+    "reason": "可尝试使用 LibreOffice 转换为文本",
+    "size": 52224,
+    "sourceExcerpt": "Word资料，状态：extracted；可尝试使用 LibreOffice 转换为文本",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-倪师人间道-卦图象解-高清版-pdf",
+    "sourceId": "src-01-天机道笔记及资料-倪师人间道-卦图象解-高清版-pdf",
+    "relativePath": "01 天机道笔记及资料\\倪师人间道_卦图象解_高清版.pdf",
+    "category": "PDF",
+    "status": "extracted",
+    "reason": "可尝试使用 pdf-parse 抽取文字",
+    "size": 5339187,
+    "sourceExcerpt": "PDF资料，状态：extracted；可尝试使用 pdf-parse 抽取文字",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-倪师易经64卦图-清楚版-pdf",
+    "sourceId": "src-01-天机道笔记及资料-倪师易经64卦图-清楚版-pdf",
+    "relativePath": "01 天机道笔记及资料\\倪师易经64卦图---清楚版.pdf",
+    "category": "PDF",
+    "status": "extracted",
+    "reason": "可尝试使用 pdf-parse 抽取文字",
+    "size": 5339187,
+    "sourceExcerpt": "PDF资料，状态：extracted；可尝试使用 pdf-parse 抽取文字",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-四柱六神用法问答-txt",
+    "sourceId": "src-01-天机道笔记及资料-四柱六神用法问答-txt",
+    "relativePath": "01 天机道笔记及资料\\四柱六神用法问答.txt",
+    "category": "文本",
+    "status": "extracted",
+    "reason": "可直接读取文本内容",
+    "size": 14194,
+    "sourceExcerpt": "文本资料，状态：extracted；可直接读取文本内容",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-天纪笔记jeff个人整理-docx",
+    "sourceId": "src-01-天机道笔记及资料-天纪笔记jeff个人整理-docx",
+    "relativePath": "01 天机道笔记及资料\\天纪笔记jeff个人整理.docx",
+    "category": "Word",
+    "status": "extracted",
+    "reason": "可尝试使用 mammoth 抽取文字",
+    "size": 51145,
+    "sourceExcerpt": "Word资料，状态：extracted；可尝试使用 mammoth 抽取文字",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-易经六十四卦图目录-doc",
+    "sourceId": "src-01-天机道笔记及资料-易经六十四卦图目录-doc",
+    "relativePath": "01 天机道笔记及资料\\易经六十四卦图目录.doc",
+    "category": "Word",
+    "status": "extracted",
+    "reason": "可尝试使用 LibreOffice 转换为文本",
+    "size": 687104,
+    "sourceExcerpt": "Word资料，状态：extracted；可尝试使用 LibreOffice 转换为文本",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01-天机道笔记及资料-易经推命批法8-doc",
+    "sourceId": "src-01-天机道笔记及资料-易经推命批法8-doc",
+    "relativePath": "01 天机道笔记及资料\\易经推命批法8.doc",
+    "category": "Word",
+    "status": "extracted",
+    "reason": "可尝试使用 LibreOffice 转换为文本",
+    "size": 67584,
+    "sourceExcerpt": "Word资料，状态：extracted；可尝试使用 LibreOffice 转换为文本",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-01倪海厦-天机道终稿-简体-pdf",
+    "sourceId": "src-01倪海厦-天机道终稿-简体-pdf",
+    "relativePath": "01倪海厦-天机道终稿 简体.pdf",
+    "category": "PDF",
+    "status": "extracted",
+    "reason": "可尝试使用 pdf-parse 抽取文字",
+    "size": 1219660,
+    "sourceExcerpt": "PDF资料，状态：extracted；可尝试使用 pdf-parse 抽取文字",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-地脉道听课笔记-doc",
+    "sourceId": "src-02-地脉道笔记及资料-地脉道听课笔记-doc",
+    "relativePath": "02 地脉道笔记及资料\\地脉道听课笔记.doc",
+    "category": "Word",
+    "status": "extracted",
+    "reason": "可尝试使用 LibreOffice 转换为文本",
+    "size": 997888,
+    "sourceExcerpt": "Word资料，状态：extracted；可尝试使用 LibreOffice 转换为文本",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-地资料-罗经透解-pdf",
+    "sourceId": "src-02-地脉道笔记及资料-地资料-罗经透解-pdf",
+    "relativePath": "02 地脉道笔记及资料\\地资料\\《罗经透解》.pdf",
+    "category": "PDF",
+    "status": "extracted",
+    "reason": "可尝试使用 pdf-parse 抽取文字",
+    "size": 6758319,
+    "sourceExcerpt": "PDF资料，状态：extracted；可尝试使用 pdf-parse 抽取文字",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-地资料-罗经透解-古字本-pdf",
+    "sourceId": "src-02-地脉道笔记及资料-地资料-罗经透解-古字本-pdf",
+    "relativePath": "02 地脉道笔记及资料\\地资料\\《罗经透解》（古字本）.pdf",
+    "category": "PDF",
+    "status": "extracted",
+    "reason": "可尝试使用 pdf-parse 抽取文字",
+    "size": 9495562,
+    "sourceExcerpt": "PDF资料，状态：extracted；可尝试使用 pdf-parse 抽取文字",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-地资料-33层古罗盘应用解说-林武障-rar",
+    "sourceId": "src-02-地脉道笔记及资料-地资料-33层古罗盘应用解说-林武障-rar",
+    "relativePath": "02 地脉道笔记及资料\\地资料\\33层古罗盘应用解说--林武障.rar",
+    "category": "压缩包",
+    "status": "index-only",
+    "reason": "压缩包仅索引；不自动解压，避免破坏原始资料结构",
+    "size": 370654723,
+    "sourceExcerpt": "压缩包资料，状态：index-only；压缩包仅索引；不自动解压，避免破坏原始资料结构",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-地资料-3二十四山阴阳夫妇相配歌-doc",
+    "sourceId": "src-02-地脉道笔记及资料-地资料-3二十四山阴阳夫妇相配歌-doc",
+    "relativePath": "02 地脉道笔记及资料\\地资料\\3二十四山阴阳夫妇相配歌.doc",
+    "category": "Word",
+    "status": "extracted",
+    "reason": "可尝试使用 LibreOffice 转换为文本",
+    "size": 37888,
+    "sourceExcerpt": "Word资料，状态：extracted；可尝试使用 LibreOffice 转换为文本",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-地资料-地纪-zip",
+    "sourceId": "src-02-地脉道笔记及资料-地资料-地纪-zip",
+    "relativePath": "02 地脉道笔记及资料\\地资料\\地纪.zip",
+    "category": "压缩包",
+    "status": "index-only",
+    "reason": "压缩包仅索引；不自动解压，避免破坏原始资料结构",
+    "size": 58993,
+    "sourceExcerpt": "压缩包资料，状态：index-only；压缩包仅索引；不自动解压，避免破坏原始资料结构",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-地资料-地理点穴撼龙经-pdf",
+    "sourceId": "src-02-地脉道笔记及资料-地资料-地理点穴撼龙经-pdf",
+    "relativePath": "02 地脉道笔记及资料\\地资料\\地理点穴撼龙经.pdf",
+    "category": "PDF",
+    "status": "failed",
+    "reason": "Invalid PDF structure",
+    "size": 20919777,
+    "sourceExcerpt": "PDF资料，状态：failed；Invalid PDF structure",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-地资料-订正罗盘52层详解-pdf",
+    "sourceId": "src-02-地脉道笔记及资料-地资料-订正罗盘52层详解-pdf",
+    "relativePath": "02 地脉道笔记及资料\\地资料\\订正罗盘52层详解.pdf",
+    "category": "PDF",
+    "status": "extracted",
+    "reason": "可尝试使用 pdf-parse 抽取文字",
+    "size": 1340506,
+    "sourceExcerpt": "PDF资料，状态：extracted；可尝试使用 pdf-parse 抽取文字",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-地资料-风水罗盘详解及罗盘使用方法-doc",
+    "sourceId": "src-02-地脉道笔记及资料-地资料-风水罗盘详解及罗盘使用方法-doc",
+    "relativePath": "02 地脉道笔记及资料\\地资料\\风水罗盘详解及罗盘使用方法.doc",
+    "category": "Word",
+    "status": "extracted",
+    "reason": "可尝试使用 LibreOffice 转换为文本",
+    "size": 346626,
+    "sourceExcerpt": "Word资料，状态：extracted；可尝试使用 LibreOffice 转换为文本",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-地资料-论天门地户-doc",
+    "sourceId": "src-02-地脉道笔记及资料-地资料-论天门地户-doc",
+    "relativePath": "02 地脉道笔记及资料\\地资料\\论天门地户.doc",
+    "category": "Word",
+    "status": "extracted",
+    "reason": "可尝试使用 LibreOffice 转换为文本",
+    "size": 14336,
+    "sourceExcerpt": "Word资料，状态：extracted；可尝试使用 LibreOffice 转换为文本",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-地资料-罗盘的使用和实战技巧-1-doc",
+    "sourceId": "src-02-地脉道笔记及资料-地资料-罗盘的使用和实战技巧-1-doc",
+    "relativePath": "02 地脉道笔记及资料\\地资料\\罗盘的使用和实战技巧(1).doc",
+    "category": "Word",
+    "status": "extracted",
+    "reason": "可尝试使用 LibreOffice 转换为文本",
+    "size": 204288,
+    "sourceExcerpt": "Word资料，状态：extracted；可尝试使用 LibreOffice 转换为文本",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-地资料-罗盘详解-宋国元-ppt",
+    "sourceId": "src-02-地脉道笔记及资料-地资料-罗盘详解-宋国元-ppt",
+    "relativePath": "02 地脉道笔记及资料\\地资料\\罗盘详解___宋国元.ppt",
+    "category": "演示文稿",
+    "status": "failed",
+    "reason": "soffice.com 退出码 1: Error: Please verify input parameters... (SfxBaseModel::impl_store <file:///C:/Users/ASUS/AppData/Local/Temp/tianji-lo-1780845538161-e99ef84ec9f718/%E7%BD%97%E7%9B%98%E8%AF%A6%E8%A7%A3___%E5%AE%8B%E5%9B%BD%E5%85%83.txt> failed: 0xc10(Error Area:Io Class:Write Code:16))",
+    "size": 339458,
+    "sourceExcerpt": "演示文稿资料，状态：failed；soffice.com 退出码 1: Error: Please verify input parameters... (SfxBaseModel::impl_store <file:///C:/Users/ASUS/AppData/Local/Temp/tianji-lo-1780845538161-e99ef84ec9f718/%E7%BD%97%E7%9B%98%E8%AF%A6%E8%A7%A3",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-地资料-倪海厦地纪日记0-7-doc",
+    "sourceId": "src-02-地脉道笔记及资料-地资料-倪海厦地纪日记0-7-doc",
+    "relativePath": "02 地脉道笔记及资料\\地资料\\倪海厦地纪日记0-7.doc",
+    "category": "Word",
+    "status": "extracted",
+    "reason": "可尝试使用 LibreOffice 转换为文本",
+    "size": 54784,
+    "sourceExcerpt": "Word资料，状态：extracted；可尝试使用 LibreOffice 转换为文本",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-地资料-倪师海厦公生平-txt",
+    "sourceId": "src-02-地脉道笔记及资料-地资料-倪师海厦公生平-txt",
+    "relativePath": "02 地脉道笔记及资料\\地资料\\倪师海厦公生平.txt",
+    "category": "文本",
+    "status": "extracted",
+    "reason": "可直接读取文本内容",
+    "size": 41185,
+    "sourceExcerpt": "文本资料，状态：extracted；可直接读取文本内容",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-地资料-三合式罗盘用法详解-pdf",
+    "sourceId": "src-02-地脉道笔记及资料-地资料-三合式罗盘用法详解-pdf",
+    "relativePath": "02 地脉道笔记及资料\\地资料\\三合式罗盘用法详解.pdf",
+    "category": "PDF",
+    "status": "extracted",
+    "reason": "可尝试使用 pdf-parse 抽取文字",
+    "size": 3652606,
+    "sourceExcerpt": "PDF资料，状态：extracted；可尝试使用 pdf-parse 抽取文字",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-地资料-阳宅开门放水法-doc",
+    "sourceId": "src-02-地脉道笔记及资料-地资料-阳宅开门放水法-doc",
+    "relativePath": "02 地脉道笔记及资料\\地资料\\阳宅开门放水法.doc",
+    "category": "Word",
+    "status": "extracted",
+    "reason": "可尝试使用 LibreOffice 转换为文本",
+    "size": 536577,
+    "sourceExcerpt": "Word资料，状态：extracted；可尝试使用 LibreOffice 转换为文本",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-地资料-A5-239-男人床位-12628526-pdf",
+    "sourceId": "src-02-地脉道笔记及资料-地资料-A5-239-男人床位-12628526-pdf",
+    "relativePath": "02 地脉道笔记及资料\\地资料\\A5.239    男人床位_12628526.pdf",
+    "category": "PDF",
+    "status": "failed",
+    "reason": "文件大小 58033503 超过默认抽取上限 31457280，已保留索引；可调高 TIANJI_MAX_EXTRACT_MB 后重试",
+    "size": 58033503,
+    "sourceExcerpt": "PDF资料，状态：failed；文件大小 58033503 超过默认抽取上限 31457280，已保留索引；可调高 TIANJI_MAX_EXTRACT_MB 后重试",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-地资料-A5-240-女人床位-13308687-pdf",
+    "sourceId": "src-02-地脉道笔记及资料-地资料-A5-240-女人床位-13308687-pdf",
+    "relativePath": "02 地脉道笔记及资料\\地资料\\A5.240  女人床位_13308687.pdf",
+    "category": "PDF",
+    "status": "failed",
+    "reason": "文件大小 41244853 超过默认抽取上限 31457280，已保留索引；可调高 TIANJI_MAX_EXTRACT_MB 后重试",
+    "size": 41244853,
+    "sourceExcerpt": "PDF资料，状态：failed；文件大小 41244853 超过默认抽取上限 31457280，已保留索引；可调高 TIANJI_MAX_EXTRACT_MB 后重试",
+    "confidence": 0.45,
+    "calibration": "index-only",
+    "calibrationStatus": "source-index-only",
+    "schoolNotes": [
+      "当前仅建立来源索引，图片、压缩包或解析失败资料需后续 OCR/人工转录。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-罗经易解-doc",
+    "sourceId": "src-02-地脉道笔记及资料-罗经易解-doc",
+    "relativePath": "02 地脉道笔记及资料\\罗经易解.doc",
+    "category": "Word",
+    "status": "extracted",
+    "reason": "可尝试使用 LibreOffice 转换为文本",
+    "size": 1856000,
+    "sourceExcerpt": "Word资料，状态：extracted；可尝试使用 LibreOffice 转换为文本",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02-地脉道笔记及资料-罗盘逐层详解-doc",
+    "sourceId": "src-02-地脉道笔记及资料-罗盘逐层详解-doc",
+    "relativePath": "02 地脉道笔记及资料\\罗盘逐层详解.doc",
+    "category": "Word",
+    "status": "extracted",
+    "reason": "可尝试使用 LibreOffice 转换为文本",
+    "size": 225280,
+    "sourceExcerpt": "Word资料，状态：extracted；可尝试使用 LibreOffice 转换为文本",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-02倪海厦-地脉道-打印稿-pdf",
+    "sourceId": "src-02倪海厦-地脉道-打印稿-pdf",
+    "relativePath": "02倪海厦-地脉道-打印稿.pdf",
+    "category": "PDF",
+    "status": "extracted",
+    "reason": "可尝试使用 pdf-parse 抽取文字",
+    "size": 678644,
+    "sourceExcerpt": "PDF资料，状态：extracted；可尝试使用 pdf-parse 抽取文字",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-03-人间道听课笔记-人间道听课笔记-doc",
+    "sourceId": "src-03-人间道听课笔记-人间道听课笔记-doc",
+    "relativePath": "03 人间道听课笔记\\人间道听课笔记.doc",
+    "category": "Word",
+    "status": "extracted",
+    "reason": "可尝试使用 LibreOffice 转换为文本",
+    "size": 87552,
+    "sourceExcerpt": "Word资料，状态：extracted；可尝试使用 LibreOffice 转换为文本",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-03倪海厦-人间道-打印稿-pdf",
+    "sourceId": "src-03倪海厦-人间道-打印稿-pdf",
+    "relativePath": "03倪海厦-人间道-打印稿.pdf",
+    "category": "PDF",
+    "status": "extracted",
+    "reason": "可尝试使用 pdf-parse 抽取文字",
+    "size": 4517954,
+    "sourceExcerpt": "PDF资料，状态：extracted；可尝试使用 pdf-parse 抽取文字",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-倪师易经64卦图-清楚版-pdf",
+    "sourceId": "src-倪师易经64卦图-清楚版-pdf",
+    "relativePath": "倪师易经64卦图---清楚版.pdf",
+    "category": "PDF",
+    "status": "extracted",
+    "reason": "可尝试使用 pdf-parse 抽取文字",
+    "size": 5339187,
+    "sourceExcerpt": "PDF资料，状态：extracted；可尝试使用 pdf-parse 抽取文字",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "source-map-src-天纪人间道易经64卦大彩图-pdf",
+    "sourceId": "src-天纪人间道易经64卦大彩图-pdf",
+    "relativePath": "天纪人间道易经64卦大彩图.pdf",
+    "category": "PDF",
+    "status": "extracted",
+    "reason": "可尝试使用 pdf-parse 抽取文字",
+    "size": 4619929,
+    "sourceExcerpt": "PDF资料，状态：extracted；可尝试使用 pdf-parse 抽取文字",
+    "confidence": 0.72,
+    "calibration": "auto-extracted",
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "来源文本已本地抽取，仍需结合原始资料人工校勘。"
+    ]
+  }
+]

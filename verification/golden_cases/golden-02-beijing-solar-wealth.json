@@ -1,0 +1,95 @@
+{
+  "id": "golden-02-beijing-solar-wealth",
+  "title": "北京阳历男命财帛校勘",
+  "auditFocus": "财帛与资源",
+  "sourceReference": {
+    "category": "蒸馏案例索引",
+    "title": "资料案例索引/北京男命样例",
+    "calibrationStatus": "engine-baseline-pending-source-review",
+    "note": "当前为成熟排盘引擎回归基线，需后续人工对照源资料中的明确命盘案例。"
+  },
+  "input": {
+    "name": "北京男命校勘",
+    "gender": "男",
+    "calendarType": "solar",
+    "birthDate": "1988-12-03",
+    "birthTime": "21:10",
+    "birthplace": "北京",
+    "timezone": "Asia/Shanghai"
+  },
+  "expectedChartFields": {
+    "engineProvider": "@ziweijs/core",
+    "palaceCount": 12,
+    "fourTransformationsMin": 1,
+    "majorPeriodsMin": 1,
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "子"
+    },
+    "bodyPalace": {
+      "name": "夫妻宫",
+      "branch": "戌"
+    }
+  },
+  "actualChartFields": {
+    "engineProvider": "@ziweijs/core",
+    "engineVersion": "0.3.0",
+    "calendarType": "solar",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "子",
+      "stars": [
+        "天同",
+        "太阴"
+      ]
+    },
+    "bodyPalace": {
+      "name": "夫妻宫",
+      "branch": "戌",
+      "stars": []
+    },
+    "palaceCount": 12,
+    "palaceNames": [
+      "福德宫",
+      "田宅宫",
+      "官禄宫",
+      "仆役宫",
+      "迁移宫",
+      "疾厄宫",
+      "财帛宫",
+      "子女宫",
+      "夫妻宫",
+      "兄弟宫",
+      "命宫",
+      "父母宫"
+    ],
+    "majorStars": [
+      "太阳",
+      "巨门",
+      "天相",
+      "天机",
+      "天梁",
+      "紫微",
+      "七杀",
+      "廉贞",
+      "破军",
+      "天府",
+      "天同",
+      "太阴",
+      "武曲",
+      "贪狼"
+    ],
+    "supportStars": [
+      "文曲",
+      "文昌",
+      "左辅",
+      "右弼"
+    ],
+    "fourTransformationsCount": 11,
+    "majorPeriodsCount": 12,
+    "yearlyHoroscopeCount": 12
+  },
+  "differences": [],
+  "calibrationStatus": "engine-baseline-match-pending-source-review",
+  "reviewConclusion": "成熟库输出与当前基线字段一致；仍需源资料明确案例做人工校勘。"
+}

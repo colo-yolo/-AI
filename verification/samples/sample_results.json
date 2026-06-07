@@ -1,0 +1,41 @@
+[
+  {
+    "input": {
+      "name": "样例一-上海女命",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "1992-05-17",
+      "birthTime": "09:30",
+      "birthplace": "上海",
+      "timezone": "Asia/Shanghai"
+    },
+    "ok": true,
+    "path": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\samples\\样例一-上海女命.md"
+  },
+  {
+    "input": {
+      "name": "样例二-北京男命",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1988-12-03",
+      "birthTime": "21:10",
+      "birthplace": "北京",
+      "timezone": "Asia/Shanghai"
+    },
+    "ok": true,
+    "path": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\samples\\样例二-北京男命.md"
+  },
+  {
+    "input": {
+      "name": "样例三-广州女命",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "2001-01-28",
+      "birthTime": "00:20",
+      "birthplace": "广州",
+      "timezone": "Asia/Shanghai"
+    },
+    "ok": true,
+    "path": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\samples\\样例三-广州女命.md"
+  }
+]

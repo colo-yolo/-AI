@@ -1,0 +1,43 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+
+test('client UI exposes chart visualization and AI topic shortcuts', async () => {
+  const html = await readFile('src/client/index.html', 'utf8');
+  const renderer = await readFile('src/client/renderer.js', 'utf8');
+  const main = await readFile('src/client/main.js', 'utf8');
+  const styles = await readFile('src/client/styles.css', 'utf8');
+
+  assert.match(html, /id="chartBoard"/);
+  assert.match(html, /name="longitude"/);
+  assert.match(html, /name="useTrueSolarTime"/);
+  assert.match(html, /真太阳时/);
+  assert.match(html, /id="settingsPanel"/);
+  assert.match(html, /name="aiBaseUrl"/);
+  assert.match(html, /name="aiModel"/);
+  assert.match(html, /name="aiReasoningEffort"/);
+  assert.match(html, /name="aiTimeoutMs"/);
+  assert.match(html, /id="relationBoard"/);
+  assert.match(html, /id="fourTransformationsView"/);
+  assert.match(html, /id="majorPeriodsView"/);
+  assert.match(html, /id="historySearch"/);
+  assert.match(html, /id="exportHtmlBtn"/);
+  assert.match(html, /data-question="事业/);
+  assert.match(html, /data-question="财帛/);
+  assert.match(html, /data-question="感情/);
+  assert.match(html, /data-question="家庭/);
+  assert.match(html, /data-question="健康/);
+  assert.match(html, /data-question="流年/);
+  assert.match(renderer, /renderChartBoard/);
+  assert.match(renderer, /renderAdvancedViews/);
+  assert.match(renderer, /filterHistoryRecords/);
+  assert.match(renderer, /renderEvidenceSources/);
+  assert.match(renderer, /previewAIRequest/);
+  assert.match(main, /exportHtml\(getHistoryDir\(\), record\.id\)/);
+  assert.match(main, /exportedHtmlPath/);
+  assert.match(styles, /\.chart-board/);
+  assert.match(styles, /\.advanced-grid/);
+  assert.match(styles, /\.settings-panel/);
+  assert.match(styles, /\.palace-tile\.life/);
+  assert.match(styles, /\.topic-shortcuts/);
+});

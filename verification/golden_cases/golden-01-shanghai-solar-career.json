@@ -1,0 +1,97 @@
+{
+  "id": "golden-01-shanghai-solar-career",
+  "title": "上海阳历女命事业校勘",
+  "auditFocus": "事业与官禄",
+  "sourceReference": {
+    "category": "蒸馏案例索引",
+    "title": "资料案例索引/上海女命样例",
+    "calibrationStatus": "engine-baseline-pending-source-review",
+    "note": "当前为成熟排盘引擎回归基线，需后续人工对照源资料中的明确命盘案例。"
+  },
+  "input": {
+    "name": "上海女命校勘",
+    "gender": "女",
+    "calendarType": "solar",
+    "birthDate": "1992-05-17",
+    "birthTime": "09:30",
+    "birthplace": "上海",
+    "timezone": "Asia/Shanghai"
+  },
+  "expectedChartFields": {
+    "engineProvider": "@ziweijs/core",
+    "palaceCount": 12,
+    "fourTransformationsMin": 1,
+    "majorPeriodsMin": 1,
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "子"
+    },
+    "bodyPalace": {
+      "name": "夫妻宫",
+      "branch": "戌"
+    }
+  },
+  "actualChartFields": {
+    "engineProvider": "@ziweijs/core",
+    "engineVersion": "0.3.0",
+    "calendarType": "solar",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "子",
+      "stars": [
+        "贪狼"
+      ]
+    },
+    "bodyPalace": {
+      "name": "夫妻宫",
+      "branch": "戌",
+      "stars": [
+        "廉贞",
+        "天府"
+      ]
+    },
+    "palaceCount": 12,
+    "palaceNames": [
+      "福德宫",
+      "田宅宫",
+      "官禄宫",
+      "仆役宫",
+      "迁移宫",
+      "疾厄宫",
+      "财帛宫",
+      "子女宫",
+      "夫妻宫",
+      "兄弟宫",
+      "命宫",
+      "父母宫"
+    ],
+    "majorStars": [
+      "武曲",
+      "天相",
+      "太阳",
+      "天梁",
+      "七杀",
+      "天机",
+      "紫微",
+      "破军",
+      "廉贞",
+      "天府",
+      "太阴",
+      "贪狼",
+      "天同",
+      "巨门"
+    ],
+    "supportStars": [
+      "文昌",
+      "左辅",
+      "右弼",
+      "文曲"
+    ],
+    "fourTransformationsCount": 15,
+    "majorPeriodsCount": 12,
+    "yearlyHoroscopeCount": 12
+  },
+  "differences": [],
+  "calibrationStatus": "engine-baseline-match-pending-source-review",
+  "reviewConclusion": "成熟库输出与当前基线字段一致；仍需源资料明确案例做人工校勘。"
+}

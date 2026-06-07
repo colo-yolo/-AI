@@ -1,0 +1,97 @@
+{
+  "id": "golden-10-true-solar",
+  "title": "真太阳时参数校勘",
+  "auditFocus": "真太阳时、经度",
+  "sourceReference": {
+    "category": "蒸馏案例索引",
+    "title": "资料案例索引/真太阳时样例",
+    "calibrationStatus": "engine-baseline-pending-source-review",
+    "note": "当前为成熟排盘引擎回归基线，需后续人工对照源资料中的明确命盘案例。"
+  },
+  "input": {
+    "name": "真太阳时校勘",
+    "gender": "男",
+    "calendarType": "solar",
+    "birthDate": "1994-10-10",
+    "birthTime": "08:05",
+    "birthplace": "西安",
+    "timezone": "Asia/Shanghai",
+    "longitude": "108.9398",
+    "useTrueSolarTime": "on"
+  },
+  "expectedChartFields": {
+    "engineProvider": "@ziweijs/core",
+    "palaceCount": 12,
+    "fourTransformationsMin": 1,
+    "majorPeriodsMin": 1,
+    "lifePalace": {
+      "name": "命宫"
+    }
+  },
+  "actualChartFields": {
+    "engineProvider": "@ziweijs/core",
+    "engineVersion": "0.3.0",
+    "calendarType": "solar",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "午",
+      "stars": [
+        "廉贞",
+        "天相",
+        "文昌"
+      ]
+    },
+    "bodyPalace": {
+      "name": "财帛宫",
+      "branch": "寅",
+      "stars": [
+        "紫微",
+        "天府",
+        "右弼"
+      ]
+    },
+    "palaceCount": 12,
+    "palaceNames": [
+      "财帛宫",
+      "子女宫",
+      "夫妻宫",
+      "兄弟宫",
+      "命宫",
+      "父母宫",
+      "福德宫",
+      "田宅宫",
+      "官禄宫",
+      "仆役宫",
+      "迁移宫",
+      "疾厄宫"
+    ],
+    "majorStars": [
+      "紫微",
+      "天府",
+      "太阴",
+      "贪狼",
+      "巨门",
+      "廉贞",
+      "天相",
+      "天梁",
+      "七杀",
+      "天同",
+      "武曲",
+      "太阳",
+      "破军",
+      "天机"
+    ],
+    "supportStars": [
+      "右弼",
+      "文昌",
+      "文曲",
+      "左辅"
+    ],
+    "fourTransformationsCount": 13,
+    "majorPeriodsCount": 12,
+    "yearlyHoroscopeCount": 12
+  },
+  "differences": [],
+  "calibrationStatus": "engine-baseline-match-pending-source-review",
+  "reviewConclusion": "成熟库输出与当前基线字段一致；仍需源资料明确案例做人工校勘。"
+}

@@ -1,0 +1,165 @@
+[
+  {
+    "ruleId": "combo-career-wealth-triad",
+    "type": "combination",
+    "id": "combo-career-wealth-triad",
+    "name": "事业财帛三方四正",
+    "keywords": [
+      "事业",
+      "财帛",
+      "官禄",
+      "迁移",
+      "仆役",
+      "三方四正"
+    ],
+    "summary": "事业与财帛宜合看官禄、财帛、迁移和仆役，不以单宫作确定判断。",
+    "sourceRefs": [
+      {
+        "title": "【文字记录PDF+补充案例图片】倪师紫微斗数案例资料.doc",
+        "category": "蒸馏片段",
+        "excerpt": "天纪第2集------紫微斗数1十二宫 国人最常用算命方法分类： 1。",
+        "calibration": "auto-extracted"
+      },
+      {
+        "title": "00 天纪听课笔记.pdf",
+        "category": "蒸馏片段",
+        "excerpt": "《天纪》—天机道02听课笔记  算命方法：铁板神算（核对六亲比较好）、子平法、紫薇斗数（最精妙、 易学难精通）。",
+        "calibration": "auto-extracted"
+      },
+      {
+        "title": "01 天机道笔记及资料\\01 天机道听课笔记.doc",
+        "category": "蒸馏片段",
+        "excerpt": "天机道 01-02听课笔记 。",
+        "calibration": "auto-extracted"
+      },
+      {
+        "title": "01 天机道笔记及资料\\02 倪海厦-天纪-天机道-听课笔记，精彩绝伦.pdf",
+        "category": "蒸馏片段",
+        "excerpt": "《天纪》—天机道02听课笔记  算命方法：铁板神算（核对六亲比较好）、子平法、紫薇斗数（最精妙、 易学难精通）。",
+        "calibration": "auto-extracted"
+      },
+      {
+        "title": "01 天机道笔记及资料\\07 天纪紫微斗数笔记详细有图版.doc",
+        "category": "蒸馏片段",
+        "excerpt": "天纪第2集------紫微斗数1十二宫 国人最常用算命方法分类： 1。",
+        "calibration": "auto-extracted"
+      }
+    ],
+    "sourceId": "src-文字记录PDF-补充案例图片-倪师紫微斗数案例资料-doc",
+    "sourceExcerpt": "天纪第2集------紫微斗数1十二宫 国人最常用算命方法分类： 1。",
+    "confidence": 0.72,
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "组合规则",
+      "紫微斗数不同流派在安星、四化、身宫、辅曜取法上可能存在差异，需人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "combo-relationship-family",
+    "type": "combination",
+    "id": "combo-relationship-family",
+    "name": "感情家庭联动",
+    "keywords": [
+      "感情",
+      "夫妻",
+      "田宅",
+      "父母",
+      "子女"
+    ],
+    "summary": "感情与家庭宜合看夫妻、田宅、父母和子女，观察互动模式而非替代个人决策。",
+    "sourceRefs": [
+      {
+        "title": "【文字记录PDF+补充案例图片】倪师紫微斗数案例资料.doc",
+        "category": "蒸馏片段",
+        "excerpt": "天纪第2集------紫微斗数1十二宫 国人最常用算命方法分类： 1。",
+        "calibration": "auto-extracted"
+      },
+      {
+        "title": "00 天纪听课笔记.pdf",
+        "category": "蒸馏片段",
+        "excerpt": "《天纪》—天机道02听课笔记  算命方法：铁板神算（核对六亲比较好）、子平法、紫薇斗数（最精妙、 易学难精通）。",
+        "calibration": "auto-extracted"
+      },
+      {
+        "title": "01 天机道笔记及资料\\01 天机道听课笔记.doc",
+        "category": "蒸馏片段",
+        "excerpt": "天机道 01-02听课笔记 。",
+        "calibration": "auto-extracted"
+      },
+      {
+        "title": "01 天机道笔记及资料\\02 倪海厦-天纪-天机道-听课笔记，精彩绝伦.pdf",
+        "category": "蒸馏片段",
+        "excerpt": "《天纪》—天机道02听课笔记  算命方法：铁板神算（核对六亲比较好）、子平法、紫薇斗数（最精妙、 易学难精通）。",
+        "calibration": "auto-extracted"
+      },
+      {
+        "title": "01 天机道笔记及资料\\07 天纪紫微斗数笔记详细有图版.doc",
+        "category": "蒸馏片段",
+        "excerpt": "天纪第2集------紫微斗数1十二宫 国人最常用算命方法分类： 1。",
+        "calibration": "auto-extracted"
+      }
+    ],
+    "sourceId": "src-文字记录PDF-补充案例图片-倪师紫微斗数案例资料-doc",
+    "sourceExcerpt": "天纪第2集------紫微斗数1十二宫 国人最常用算命方法分类： 1。",
+    "confidence": 0.72,
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "组合规则",
+      "紫微斗数不同流派在安星、四化、身宫、辅曜取法上可能存在差异，需人工校勘。"
+    ]
+  },
+  {
+    "ruleId": "combo-shapolang",
+    "type": "combination",
+    "id": "combo-shapolang",
+    "name": "杀破狼动象",
+    "keywords": [
+      "七杀",
+      "破军",
+      "贪狼",
+      "变化",
+      "开创"
+    ],
+    "summary": "七杀、破军、贪狼同时形成主题时，可视为变化、突破、开创与欲望管理线索。",
+    "sourceRefs": [
+      {
+        "title": "【文字记录PDF+补充案例图片】倪师紫微斗数案例资料.doc",
+        "category": "蒸馏片段",
+        "excerpt": "天纪第2集------紫微斗数1十二宫 国人最常用算命方法分类： 1。",
+        "calibration": "auto-extracted"
+      },
+      {
+        "title": "00 天纪听课笔记.pdf",
+        "category": "蒸馏片段",
+        "excerpt": "《天纪》—天机道02听课笔记  算命方法：铁板神算（核对六亲比较好）、子平法、紫薇斗数（最精妙、 易学难精通）。",
+        "calibration": "auto-extracted"
+      },
+      {
+        "title": "01 天机道笔记及资料\\01 天机道听课笔记.doc",
+        "category": "蒸馏片段",
+        "excerpt": "天机道 01-02听课笔记 。",
+        "calibration": "auto-extracted"
+      },
+      {
+        "title": "01 天机道笔记及资料\\02 倪海厦-天纪-天机道-听课笔记，精彩绝伦.pdf",
+        "category": "蒸馏片段",
+        "excerpt": "《天纪》—天机道02听课笔记  算命方法：铁板神算（核对六亲比较好）、子平法、紫薇斗数（最精妙、 易学难精通）。",
+        "calibration": "auto-extracted"
+      },
+      {
+        "title": "01 天机道笔记及资料\\07 天纪紫微斗数笔记详细有图版.doc",
+        "category": "蒸馏片段",
+        "excerpt": "天纪第2集------紫微斗数1十二宫 国人最常用算命方法分类： 1。",
+        "calibration": "auto-extracted"
+      }
+    ],
+    "sourceId": "src-文字记录PDF-补充案例图片-倪师紫微斗数案例资料-doc",
+    "sourceExcerpt": "天纪第2集------紫微斗数1十二宫 国人最常用算命方法分类： 1。",
+    "confidence": 0.72,
+    "calibrationStatus": "auto-extracted-pending-review",
+    "schoolNotes": [
+      "组合规则",
+      "紫微斗数不同流派在安星、四化、身宫、辅曜取法上可能存在差异，需人工校勘。"
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Local secrets and user configuration
+.env
+.env.*
+!.env.example
+
+# Build and packaged artifacts
+release/
+dist/
+out/
+*.zip
+*.7z
+*.rar
+*.exe
+
+# Runtime/user data
+user_data/
+history/
+*.log
+
+# Large extracted source text generated from private/local materials
+distilled/extracted_text/
+
+# OS/editor/cache files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.tmp
+*.bak
+
+# npm cache/debug output
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

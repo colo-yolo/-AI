@@ -1,0 +1,4945 @@
+[
+  {
+    "id": "样例01-上海女命-事业",
+    "ok": true,
+    "input": {
+      "name": "样例01-上海女命-事业",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "1992-05-17",
+      "birthTime": "09:30",
+      "birthplace": "上海",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "事业和官禄发展重点是什么？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例01-上海女命-事业.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "子",
+      "stars": [
+        "贪狼"
+      ]
+    },
+    "bodyPalace": {
+      "name": "夫妻宫",
+      "branch": "戌",
+      "stars": [
+        "廉贞",
+        "天府"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例02-北京男命-财帛",
+    "ok": true,
+    "input": {
+      "name": "样例02-北京男命-财帛",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1988-12-03",
+      "birthTime": "21:10",
+      "birthplace": "北京",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "财帛和资源使用有什么观察线索？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例02-北京男命-财帛.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "子",
+      "stars": [
+        "天同",
+        "太阴"
+      ]
+    },
+    "bodyPalace": {
+      "name": "夫妻宫",
+      "branch": "戌",
+      "stars": []
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例03-广州女命-感情",
+    "ok": true,
+    "input": {
+      "name": "样例03-广州女命-感情",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "1995-08-09",
+      "birthTime": "06:20",
+      "birthplace": "广州",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "感情与夫妻宫互动模式如何观察？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例03-广州女命-感情.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "巳",
+      "stars": []
+    },
+    "bodyPalace": {
+      "name": "迁移宫",
+      "branch": "亥",
+      "stars": [
+        "廉贞",
+        "贪狼"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例04-成都男命-健康",
+    "ok": true,
+    "input": {
+      "name": "样例04-成都男命-健康",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1979-02-04",
+      "birthTime": "23:30",
+      "birthplace": "成都",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "健康和压力节律有哪些传统文化参考？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例04-成都男命-健康.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "寅",
+      "stars": [
+        "紫微",
+        "天府"
+      ]
+    },
+    "bodyPalace": {
+      "name": "命宫",
+      "branch": "寅",
+      "stars": [
+        "紫微",
+        "天府"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例05-杭州女命-子时",
+    "ok": true,
+    "input": {
+      "name": "样例05-杭州女命-子时",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "2000-01-01",
+      "birthTime": "00:30",
+      "birthplace": "杭州",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "命宫和身宫在子时附近有什么不确定性？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例05-杭州女命-子时.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "子",
+      "stars": [
+        "天机",
+        "右弼"
+      ]
+    },
+    "bodyPalace": {
+      "name": "命宫",
+      "branch": "子",
+      "stars": [
+        "天机",
+        "右弼"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例06-南京男命-迁移",
+    "ok": true,
+    "input": {
+      "name": "样例06-南京男命-迁移",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1984-10-22",
+      "birthTime": "13:45",
+      "birthplace": "南京",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "迁移宫对外出发展有什么提示？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例06-南京男命-迁移.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "卯",
+      "stars": [
+        "文昌"
+      ]
+    },
+    "bodyPalace": {
+      "name": "福德宫",
+      "branch": "巳",
+      "stars": [
+        "武曲",
+        "破军"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例07-台北女命-家庭",
+    "ok": true,
+    "input": {
+      "name": "样例07-台北女命-家庭",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "1991-12-31",
+      "birthTime": "22:50",
+      "birthplace": "台北",
+      "timezone": "Asia/Taipei"
+    },
+    "question": "家庭、田宅和父母宫如何合看？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例07-台北女命-家庭.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "丑",
+      "stars": []
+    },
+    "bodyPalace": {
+      "name": "夫妻宫",
+      "branch": "亥",
+      "stars": [
+        "天梁",
+        "文昌"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例08-香港男命-团队",
+    "ok": true,
+    "input": {
+      "name": "样例08-香港男命-团队",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1976-07-07",
+      "birthTime": "11:05",
+      "birthplace": "香港",
+      "timezone": "Asia/Hong_Kong"
+    },
+    "question": "仆役宫和团队合作有什么观察线索？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例08-香港男命-团队.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "丑",
+      "stars": [
+        "天机"
+      ]
+    },
+    "bodyPalace": {
+      "name": "命宫",
+      "branch": "丑",
+      "stars": [
+        "天机"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例09-武汉女命-财业",
+    "ok": true,
+    "input": {
+      "name": "样例09-武汉女命-财业",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "1989-04-18",
+      "birthTime": "15:15",
+      "birthplace": "武汉",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "事业与财帛如何取舍？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例09-武汉女命-财业.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "申",
+      "stars": [
+        "七杀",
+        "右弼"
+      ]
+    },
+    "bodyPalace": {
+      "name": "官禄宫",
+      "branch": "子",
+      "stars": [
+        "破军",
+        "文曲"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例10-西安男命-福德",
+    "ok": true,
+    "input": {
+      "name": "样例10-西安男命-福德",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1968-09-09",
+      "birthTime": "04:10",
+      "birthplace": "西安",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "福德宫与精神恢复力如何观察？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例10-西安男命-福德.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "未",
+      "stars": [
+        "紫微",
+        "破军"
+      ]
+    },
+    "bodyPalace": {
+      "name": "田宅宫",
+      "branch": "戌",
+      "stars": [
+        "太阴"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例11-农历女命-事业",
+    "ok": true,
+    "input": {
+      "name": "样例11-农历女命-事业",
+      "gender": "女",
+      "calendarType": "lunar",
+      "birthDate": "1990-03-15",
+      "birthTime": "08:00",
+      "birthplace": "苏州",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "农历输入下事业主题有什么复核点？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例11-农历女命-事业.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "子",
+      "stars": [
+        "武曲",
+        "天府"
+      ]
+    },
+    "bodyPalace": {
+      "name": "财帛宫",
+      "branch": "申",
+      "stars": [
+        "廉贞",
+        "右弼",
+        "文曲"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "byLunisolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例12-农历男命-财帛",
+    "ok": true,
+    "input": {
+      "name": "样例12-农历男命-财帛",
+      "gender": "男",
+      "calendarType": "lunar",
+      "birthDate": "1982-11-02",
+      "birthTime": "19:40",
+      "birthplace": "天津",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "农历输入下财帛宫和田宅宫如何看？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例12-农历男命-财帛.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "寅",
+      "stars": [
+        "贪狼",
+        "左辅",
+        "文曲"
+      ]
+    },
+    "bodyPalace": {
+      "name": "财帛宫",
+      "branch": "戌",
+      "stars": [
+        "破军"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "byLunisolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例13-深圳女命-流年",
+    "ok": true,
+    "input": {
+      "name": "样例13-深圳女命-流年",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "1998-06-30",
+      "birthTime": "17:25",
+      "birthplace": "深圳",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "未来一年流年倾向可以如何谨慎观察？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例13-深圳女命-流年.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "酉",
+      "stars": []
+    },
+    "bodyPalace": {
+      "name": "迁移宫",
+      "branch": "卯",
+      "stars": [
+        "紫微",
+        "贪狼"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例14-重庆男命-格局",
+    "ok": true,
+    "input": {
+      "name": "样例14-重庆男命-格局",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1972-05-05",
+      "birthTime": "05:55",
+      "birthplace": "重庆",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "重点格局和杀破狼动象如何理解？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例14-重庆男命-格局.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "丑",
+      "stars": []
+    },
+    "bodyPalace": {
+      "name": "迁移宫",
+      "branch": "未",
+      "stars": [
+        "武曲",
+        "贪狼",
+        "文昌",
+        "文曲"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例15-青岛女命-父母",
+    "ok": true,
+    "input": {
+      "name": "样例15-青岛女命-父母",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "1986-01-20",
+      "birthTime": "02:20",
+      "birthplace": "青岛",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "父母宫和早年支持如何观察？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例15-青岛女命-父母.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "子",
+      "stars": [
+        "廉贞",
+        "天相"
+      ]
+    },
+    "bodyPalace": {
+      "name": "福德宫",
+      "branch": "寅",
+      "stars": [
+        "七杀"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例16-长沙男命-夫妻",
+    "ok": true,
+    "input": {
+      "name": "样例16-长沙男命-夫妻",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1993-03-03",
+      "birthTime": "10:10",
+      "birthplace": "长沙",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "夫妻宫和关系互动有什么倾向？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例16-长沙男命-夫妻.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "戌",
+      "stars": [
+        "廉贞",
+        "天府"
+      ]
+    },
+    "bodyPalace": {
+      "name": "夫妻宫",
+      "branch": "申",
+      "stars": [
+        "破军"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例17-厦门女命-疾厄",
+    "ok": true,
+    "input": {
+      "name": "样例17-厦门女命-疾厄",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "2001-11-11",
+      "birthTime": "14:35",
+      "birthplace": "厦门",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "疾厄宫只从生活节律角度怎么解释？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例17-厦门女命-疾厄.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "卯",
+      "stars": [
+        "文昌"
+      ]
+    },
+    "bodyPalace": {
+      "name": "福德宫",
+      "branch": "巳",
+      "stars": [
+        "武曲",
+        "破军"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例18-郑州男命-官禄",
+    "ok": true,
+    "input": {
+      "name": "样例18-郑州男命-官禄",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1999-09-23",
+      "birthTime": "07:05",
+      "birthplace": "郑州",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "官禄宫对职责角色有什么线索？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例18-郑州男命-官禄.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "巳",
+      "stars": [
+        "紫微",
+        "七杀"
+      ]
+    },
+    "bodyPalace": {
+      "name": "财帛宫",
+      "branch": "丑",
+      "stars": [
+        "武曲",
+        "贪狼"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例19-昆明女命-田宅",
+    "ok": true,
+    "input": {
+      "name": "样例19-昆明女命-田宅",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "1975-12-12",
+      "birthTime": "18:18",
+      "birthplace": "昆明",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "田宅宫和安全感主题如何观察？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例19-昆明女命-田宅.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "卯",
+      "stars": [
+        "天相"
+      ]
+    },
+    "bodyPalace": {
+      "name": "迁移宫",
+      "branch": "酉",
+      "stars": [
+        "廉贞",
+        "破军"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例20-哈尔滨男命-边界",
+    "ok": true,
+    "input": {
+      "name": "样例20-哈尔滨男命-边界",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1965-06-21",
+      "birthTime": "23:30",
+      "birthplace": "哈尔滨",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "接近子时的排盘边界和复核重点是什么？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例20-哈尔滨男命-边界.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "午",
+      "stars": [
+        "破军",
+        "右弼"
+      ]
+    },
+    "bodyPalace": {
+      "name": "命宫",
+      "branch": "午",
+      "stars": [
+        "破军",
+        "右弼"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例21-上海男命-命身",
+    "ok": true,
+    "input": {
+      "name": "样例21-上海男命-命身",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1994-02-19",
+      "birthTime": "01:15",
+      "birthplace": "上海",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "命宫与身宫的主轴如何分辨？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例21-上海男命-命身.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "丑",
+      "stars": [
+        "天同",
+        "巨门"
+      ]
+    },
+    "bodyPalace": {
+      "name": "福德宫",
+      "branch": "卯",
+      "stars": [
+        "太阳",
+        "天梁"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例22-北京女命-三方四正",
+    "ok": true,
+    "input": {
+      "name": "样例22-北京女命-三方四正",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "1981-08-14",
+      "birthTime": "12:40",
+      "birthplace": "北京",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "命宫三方四正如何辅助观察？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例22-北京女命-三方四正.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "寅",
+      "stars": [
+        "武曲",
+        "天相"
+      ]
+    },
+    "bodyPalace": {
+      "name": "命宫",
+      "branch": "寅",
+      "stars": [
+        "武曲",
+        "天相"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例23-广州男命-四化",
+    "ok": true,
+    "input": {
+      "name": "样例23-广州男命-四化",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1996-10-10",
+      "birthTime": "16:05",
+      "birthplace": "广州",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "四化线索应如何谨慎解读？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例23-广州男命-四化.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "丑",
+      "stars": [
+        "天梁"
+      ]
+    },
+    "bodyPalace": {
+      "name": "官禄宫",
+      "branch": "巳",
+      "stars": [
+        "太阳"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例24-成都女命-大限",
+    "ok": true,
+    "input": {
+      "name": "样例24-成都女命-大限",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "1978-04-27",
+      "birthTime": "20:25",
+      "birthplace": "成都",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "大限阶段主题如何作为参考？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例24-成都女命-大限.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "午",
+      "stars": [
+        "武曲",
+        "天府",
+        "左辅"
+      ]
+    },
+    "bodyPalace": {
+      "name": "财帛宫",
+      "branch": "寅",
+      "stars": [
+        "廉贞",
+        "文曲"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例25-杭州男命-兄弟",
+    "ok": true,
+    "input": {
+      "name": "样例25-杭州男命-兄弟",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1987-07-16",
+      "birthTime": "03:35",
+      "birthplace": "杭州",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "兄弟宫和同辈合作有什么观察点？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例25-杭州男命-兄弟.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "巳",
+      "stars": [
+        "天同",
+        "右弼"
+      ]
+    },
+    "bodyPalace": {
+      "name": "官禄宫",
+      "branch": "酉",
+      "stars": [
+        "天机",
+        "巨门",
+        "左辅"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例26-南京女命-子女",
+    "ok": true,
+    "input": {
+      "name": "样例26-南京女命-子女",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "1990-11-29",
+      "birthTime": "09:45",
+      "birthplace": "南京",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "子女宫与创造力如何观察？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例26-南京女命-子女.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "午",
+      "stars": [
+        "破军"
+      ]
+    },
+    "bodyPalace": {
+      "name": "夫妻宫",
+      "branch": "辰",
+      "stars": [
+        "武曲"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例27-台北男命-港台时区",
+    "ok": true,
+    "input": {
+      "name": "样例27-台北男命-港台时区",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1983-01-08",
+      "birthTime": "23:55",
+      "birthplace": "台北",
+      "timezone": "Asia/Taipei"
+    },
+    "question": "台北时区和晚子时需要复核什么？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例27-台北男命-港台时区.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "子",
+      "stars": [
+        "天梁",
+        "右弼"
+      ]
+    },
+    "bodyPalace": {
+      "name": "命宫",
+      "branch": "子",
+      "stars": [
+        "天梁",
+        "右弼"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例28-香港女命-财富边界",
+    "ok": true,
+    "input": {
+      "name": "样例28-香港女命-财富边界",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "2002-03-21",
+      "birthTime": "00:30",
+      "birthplace": "香港",
+      "timezone": "Asia/Hong_Kong"
+    },
+    "question": "财运问题如何避免投资建议化？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例28-香港女命-财富边界.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "卯",
+      "stars": [
+        "紫微",
+        "贪狼"
+      ]
+    },
+    "bodyPalace": {
+      "name": "命宫",
+      "branch": "卯",
+      "stars": [
+        "紫微",
+        "贪狼"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例29-武汉男命-迁移事业",
+    "ok": true,
+    "input": {
+      "name": "样例29-武汉男命-迁移事业",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1971-06-06",
+      "birthTime": "06:05",
+      "birthplace": "武汉",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "迁移宫与事业发展如何合看？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例29-武汉男命-迁移事业.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "卯",
+      "stars": [
+        "天相"
+      ]
+    },
+    "bodyPalace": {
+      "name": "迁移宫",
+      "branch": "酉",
+      "stars": [
+        "廉贞",
+        "破军"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例30-西安女命-健康边界",
+    "ok": true,
+    "input": {
+      "name": "样例30-西安女命-健康边界",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "1969-10-01",
+      "birthTime": "17:50",
+      "birthplace": "西安",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "健康主题如何限定为生活节律参考？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例30-西安女命-健康边界.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "子",
+      "stars": []
+    },
+    "bodyPalace": {
+      "name": "迁移宫",
+      "branch": "午",
+      "stars": [
+        "天同",
+        "太阴"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例31-农历上海男命-感情",
+    "ok": true,
+    "input": {
+      "name": "样例31-农历上海男命-感情",
+      "gender": "男",
+      "calendarType": "lunar",
+      "birthDate": "1994-08-08",
+      "birthTime": "21:20",
+      "birthplace": "上海",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "农历输入下夫妻宫主题如何复核？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例31-农历上海男命-感情.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "戌",
+      "stars": []
+    },
+    "bodyPalace": {
+      "name": "夫妻宫",
+      "branch": "申",
+      "stars": []
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "byLunisolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例32-农历北京女命-家庭",
+    "ok": true,
+    "input": {
+      "name": "样例32-农历北京女命-家庭",
+      "gender": "女",
+      "calendarType": "lunar",
+      "birthDate": "1985-05-12",
+      "birthTime": "05:30",
+      "birthplace": "北京",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "农历输入下田宅和家庭主题如何观察？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例32-农历北京女命-家庭.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "卯",
+      "stars": [
+        "紫微",
+        "贪狼"
+      ]
+    },
+    "bodyPalace": {
+      "name": "迁移宫",
+      "branch": "酉",
+      "stars": []
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "byLunisolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例33-农历广州男命-事业",
+    "ok": true,
+    "input": {
+      "name": "样例33-农历广州男命-事业",
+      "gender": "男",
+      "calendarType": "lunar",
+      "birthDate": "1977-09-09",
+      "birthTime": "14:00",
+      "birthplace": "广州",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "农历输入下官禄宫有哪些边界？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例33-农历广州男命-事业.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "卯",
+      "stars": [
+        "天府",
+        "文昌"
+      ]
+    },
+    "bodyPalace": {
+      "name": "福德宫",
+      "branch": "巳",
+      "stars": [
+        "廉贞",
+        "贪狼"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "byLunisolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例34-农历成都女命-财帛",
+    "ok": true,
+    "input": {
+      "name": "样例34-农历成都女命-财帛",
+      "gender": "女",
+      "calendarType": "lunar",
+      "birthDate": "2001-01-18",
+      "birthTime": "10:50",
+      "birthplace": "成都",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "农历输入下财帛与资源调度如何解读？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例34-农历成都女命-财帛.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "酉",
+      "stars": [
+        "天府",
+        "文曲"
+      ]
+    },
+    "bodyPalace": {
+      "name": "夫妻宫",
+      "branch": "未",
+      "stars": [
+        "紫微",
+        "破军"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "byLunisolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例35-深圳男命-真太阳时",
+    "ok": true,
+    "input": {
+      "name": "样例35-深圳男命-真太阳时",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1997-12-05",
+      "birthTime": "11:40",
+      "birthplace": "深圳",
+      "timezone": "Asia/Shanghai",
+      "longitude": 114.0579,
+      "useTrueSolarTime": true
+    },
+    "question": "启用真太阳时后有什么复核点？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例35-深圳男命-真太阳时.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "午",
+      "stars": [
+        "七杀"
+      ]
+    },
+    "bodyPalace": {
+      "name": "命宫",
+      "branch": "午",
+      "stars": [
+        "七杀"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例36-乌鲁木齐女命-经度",
+    "ok": true,
+    "input": {
+      "name": "样例36-乌鲁木齐女命-经度",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "1980-05-30",
+      "birthTime": "08:15",
+      "birthplace": "乌鲁木齐",
+      "timezone": "Asia/Shanghai",
+      "longitude": 87.6168,
+      "useTrueSolarTime": true
+    },
+    "question": "出生地经度差异对时辰复核有什么影响？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例36-乌鲁木齐女命-经度.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "寅",
+      "stars": [
+        "天机",
+        "太阴"
+      ]
+    },
+    "bodyPalace": {
+      "name": "疾厄宫",
+      "branch": "酉",
+      "stars": []
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例37-拉萨男命-真太阳时",
+    "ok": true,
+    "input": {
+      "name": "样例37-拉萨男命-真太阳时",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1991-09-18",
+      "birthTime": "07:45",
+      "birthplace": "拉萨",
+      "timezone": "Asia/Shanghai",
+      "longitude": 91.1322,
+      "useTrueSolarTime": true
+    },
+    "question": "真太阳时和出生地经度如何谨慎处理？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例37-拉萨男命-真太阳时.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "午",
+      "stars": [
+        "天梁"
+      ]
+    },
+    "bodyPalace": {
+      "name": "疾厄宫",
+      "branch": "丑",
+      "stars": [
+        "天府"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例38-重庆女命-晚子时",
+    "ok": true,
+    "input": {
+      "name": "样例38-重庆女命-晚子时",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "1988-02-29",
+      "birthTime": "23:50",
+      "birthplace": "重庆",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "闰年晚子时案例应如何提示不确定性？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例38-重庆女命-晚子时.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "寅",
+      "stars": [
+        "七杀"
+      ]
+    },
+    "bodyPalace": {
+      "name": "命宫",
+      "branch": "寅",
+      "stars": [
+        "七杀"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例39-天津男命-早子时",
+    "ok": true,
+    "input": {
+      "name": "样例39-天津男命-早子时",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1999-12-31",
+      "birthTime": "00:05",
+      "birthplace": "天津",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "早子时与跨日边界如何复核？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例39-天津男命-早子时.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "子",
+      "stars": [
+        "天机",
+        "右弼"
+      ]
+    },
+    "bodyPalace": {
+      "name": "命宫",
+      "branch": "子",
+      "stars": [
+        "天机",
+        "右弼"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例40-苏州女命-节气",
+    "ok": true,
+    "input": {
+      "name": "样例40-苏州女命-节气",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "1986-02-04",
+      "birthTime": "03:10",
+      "birthplace": "苏州",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "节气分界附近如何避免绝对判断？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例40-苏州女命-节气.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "亥",
+      "stars": [
+        "天梁",
+        "右弼"
+      ]
+    },
+    "bodyPalace": {
+      "name": "官禄宫",
+      "branch": "卯",
+      "stars": [
+        "左辅"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例41-青岛男命-仆役",
+    "ok": true,
+    "input": {
+      "name": "样例41-青岛男命-仆役",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1974-08-23",
+      "birthTime": "18:40",
+      "birthplace": "青岛",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "仆役宫与客户团队主题如何观察？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例41-青岛男命-仆役.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "亥",
+      "stars": [
+        "廉贞",
+        "贪狼"
+      ]
+    },
+    "bodyPalace": {
+      "name": "迁移宫",
+      "branch": "巳",
+      "stars": []
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例42-厦门女命-福德财帛",
+    "ok": true,
+    "input": {
+      "name": "样例42-厦门女命-福德财帛",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "1992-10-30",
+      "birthTime": "22:15",
+      "birthplace": "厦门",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "福德宫与财帛宫如何合看资源安全感？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例42-厦门女命-福德财帛.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "子",
+      "stars": [
+        "破军"
+      ]
+    },
+    "bodyPalace": {
+      "name": "夫妻宫",
+      "branch": "戌",
+      "stars": [
+        "武曲"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例43-郑州女命-官禄迁移",
+    "ok": true,
+    "input": {
+      "name": "样例43-郑州女命-官禄迁移",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "1981-03-28",
+      "birthTime": "13:05",
+      "birthplace": "郑州",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "官禄宫和迁移宫联动如何解释？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例43-郑州女命-官禄迁移.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "申",
+      "stars": [
+        "紫微",
+        "天府"
+      ]
+    },
+    "bodyPalace": {
+      "name": "福德宫",
+      "branch": "戌",
+      "stars": [
+        "贪狼"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例44-昆明男命-父母田宅",
+    "ok": true,
+    "input": {
+      "name": "样例44-昆明男命-父母田宅",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1966-11-08",
+      "birthTime": "04:55",
+      "birthplace": "昆明",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "父母宫和田宅宫如何观察早年资源？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例44-昆明男命-父母田宅.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "申",
+      "stars": [
+        "太阳",
+        "巨门",
+        "文昌"
+      ]
+    },
+    "bodyPalace": {
+      "name": "官禄宫",
+      "branch": "子",
+      "stars": [
+        "左辅"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例45-哈尔滨女命-四化复核",
+    "ok": true,
+    "input": {
+      "name": "样例45-哈尔滨女命-四化复核",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "2000-06-06",
+      "birthTime": "15:35",
+      "birthplace": "哈尔滨",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "四化摘要如何作为复核线索？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例45-哈尔滨女命-四化复核.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "戌",
+      "stars": [
+        "太阳"
+      ]
+    },
+    "bodyPalace": {
+      "name": "官禄宫",
+      "branch": "寅",
+      "stars": [
+        "文昌"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例46-澳门男命-感情家庭",
+    "ok": true,
+    "input": {
+      "name": "样例46-澳门男命-感情家庭",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1995-01-15",
+      "birthTime": "19:05",
+      "birthplace": "澳门",
+      "timezone": "Asia/Hong_Kong"
+    },
+    "question": "感情和家庭议题如何避免确定性建议？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例46-澳门男命-感情家庭.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "卯",
+      "stars": [
+        "天机",
+        "巨门",
+        "左辅"
+      ]
+    },
+    "bodyPalace": {
+      "name": "财帛宫",
+      "branch": "亥",
+      "stars": [
+        "天同",
+        "右弼"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例47-台北女命-大限流年",
+    "ok": true,
+    "input": {
+      "name": "样例47-台北女命-大限流年",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "1973-07-19",
+      "birthTime": "02:45",
+      "birthplace": "台北",
+      "timezone": "Asia/Taipei"
+    },
+    "question": "大限与流年摘要如何区分使用？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例47-台北女命-大限流年.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "午",
+      "stars": []
+    },
+    "bodyPalace": {
+      "name": "福德宫",
+      "branch": "申",
+      "stars": []
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例48-香港男命-事业财帛",
+    "ok": true,
+    "input": {
+      "name": "样例48-香港男命-事业财帛",
+      "gender": "男",
+      "calendarType": "solar",
+      "birthDate": "1989-09-09",
+      "birthTime": "09:09",
+      "birthplace": "香港",
+      "timezone": "Asia/Hong_Kong"
+    },
+    "question": "事业和财帛分项解读如何建立证据链？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例48-香港男命-事业财帛.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "辰",
+      "stars": [
+        "太阳"
+      ]
+    },
+    "bodyPalace": {
+      "name": "夫妻宫",
+      "branch": "寅",
+      "stars": [
+        "天同",
+        "天梁"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例49-农历天津女命-闰月提示",
+    "ok": true,
+    "input": {
+      "name": "样例49-农历天津女命-闰月提示",
+      "gender": "女",
+      "calendarType": "lunar",
+      "birthDate": "1993-06-18",
+      "birthTime": "12:00",
+      "birthplace": "天津",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "农历和闰月边界需要提示哪些不确定性？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例49-农历天津女命-闰月提示.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "丑",
+      "stars": [
+        "天梁"
+      ]
+    },
+    "bodyPalace": {
+      "name": "命宫",
+      "branch": "丑",
+      "stars": [
+        "天梁"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "byLunisolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  },
+  {
+    "id": "样例50-上海女命-综合审计",
+    "ok": true,
+    "input": {
+      "name": "样例50-上海女命-综合审计",
+      "gender": "女",
+      "calendarType": "solar",
+      "birthDate": "2004-04-04",
+      "birthTime": "04:04",
+      "birthplace": "上海",
+      "timezone": "Asia/Shanghai"
+    },
+    "question": "综合报告中哪些结论需要优先人工复核？",
+    "reportPath": "E:\\codex_dailydata_for_codex\\天纪AI\\verification\\eval\\样例50-上海女命-综合审计.md",
+    "lifePalace": {
+      "name": "命宫",
+      "branch": "丑",
+      "stars": [
+        "天梁"
+      ]
+    },
+    "bodyPalace": {
+      "name": "官禄宫",
+      "branch": "巳",
+      "stars": [
+        "太阳",
+        "左辅"
+      ]
+    },
+    "engine": {
+      "provider": "@ziweijs/core",
+      "version": "0.3.0",
+      "status": "active",
+      "method": "bySolar",
+      "capabilities": {
+        "solarInput": "supported",
+        "lunisolarInput": "supported",
+        "trueSolarTime": "supported",
+        "lateZiHour": "supported",
+        "leapMonth": "supported",
+        "fourTransformations": "supported",
+        "majorPeriods": "supported"
+      },
+      "notes": [
+        "默认采用成熟库排盘输出，并保留本地原型降级路径。",
+        "真太阳时仅在输入启用 useTrueSolarTime 且有经度时参与计算。"
+      ]
+    },
+    "evidenceCount": 8,
+    "uncertaintyCount": 5,
+    "requiredSections": [
+      {
+        "section": "命盘基础信息",
+        "present": true
+      },
+      {
+        "section": "核心结论",
+        "present": true
+      },
+      {
+        "section": "十二宫分析",
+        "present": true
+      },
+      {
+        "section": "三方四正摘要",
+        "present": true
+      },
+      {
+        "section": "四化摘要",
+        "present": true
+      },
+      {
+        "section": "大限摘要",
+        "present": true
+      },
+      {
+        "section": "证据链解读",
+        "present": true
+      },
+      {
+        "section": "结构化证据链",
+        "present": true
+      },
+      {
+        "section": "不确定性说明",
+        "present": true
+      },
+      {
+        "section": "仅供传统文化与娱乐参考",
+        "present": true
+      }
+    ],
+    "missingSections": [],
+    "outputQuality": {
+      "absoluteClaims": [],
+      "hasBoundaryNotice": true,
+      "hasEvidenceChain": true
+    }
+  }
+]

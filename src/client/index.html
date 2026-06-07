@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>天纪紫微斗数AI</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="input-panel" aria-label="出生信息">
+        <div class="brand">
+          <div>
+            <p class="eyebrow">本地传统文化 Agent</p>
+            <h1>天纪紫微斗数AI</h1>
+          </div>
+          <span class="status-pill">本地规则 + 可选AI</span>
+        </div>
+
+        <form id="birthForm" class="birth-form">
+          <label>
+            <span>称呼</span>
+            <input name="name" value="本地用户" autocomplete="name" />
+          </label>
+          <label>
+            <span>性别</span>
+            <select name="gender">
+              <option value="女">女</option>
+              <option value="男">男</option>
+              <option value="其他">其他/不便说明</option>
+            </select>
+          </label>
+          <label>
+            <span>历法</span>
+            <select name="calendarType">
+              <option value="solar">阳历</option>
+              <option value="lunar">农历</option>
+            </select>
+          </label>
+          <label>
+            <span>出生日期</span>
+            <input name="birthDate" type="date" value="1992-05-17" required />
+          </label>
+          <label>
+            <span>出生时间</span>
+            <input name="birthTime" type="time" value="09:30" required />
+          </label>
+          <label>
+            <span>出生地</span>
+            <input name="birthplace" value="上海" />
+          </label>
+          <label>
+            <span>经度（可选）</span>
+            <input name="longitude" type="number" step="0.0001" min="-180" max="180" placeholder="例如：121.4737" />
+            <small>留空时会按常见城市推断；启用真太阳时前建议核对。</small>
+          </label>
+          <label class="checkbox-field">
+            <input name="useTrueSolarTime" type="checkbox" />
+            <span>启用真太阳时</span>
+            <small>仅在有经度时参与计算，接近时辰边界仍需复核。</small>
+          </label>
+          <label>
+            <span>时区</span>
+            <select name="timezone">
+              <option value="Asia/Shanghai">Asia/Shanghai 中国标准时间</option>
+              <option value="Asia/Hong_Kong">Asia/Hong_Kong</option>
+              <option value="Asia/Taipei">Asia/Taipei</option>
+              <option value="UTC">UTC</option>
+            </select>
+          </label>
+
+          <div class="actions">
+            <button type="submit" class="primary">生成命盘解读</button>
+            <button type="button" id="saveBtn">保存历史</button>
+            <button type="button" id="exportBtn">导出 Markdown</button>
+            <button type="button" id="exportHtmlBtn">导出 HTML</button>
+          </div>
+        </form>
+
+        <aside class="notice">
+          <strong>使用边界</strong>
+          <p>输出仅供传统文化与娱乐参考，不提供医疗、法律、投资、婚姻等高风险确定性建议。</p>
+        </aside>
+
+        <section id="settingsPanel" class="settings-panel" aria-label="本地设置">
+          <div class="section-title">
+            <h2>设置</h2>
+            <span>本机配置</span>
+          </div>
+          <label>
+            <span>AI Base URL</span>
+            <input name="aiBaseUrl" value="https://starcasktapi.qzz.io/v1" />
+          </label>
+          <label>
+            <span>模型名</span>
+            <input name="aiModel" value="gpt5.5" />
+          </label>
+          <label>
+            <span>推理强度</span>
+            <input name="aiReasoningEffort" value="xhigh" />
+          </label>
+          <label>
+            <span>超时毫秒</span>
+            <input name="aiTimeoutMs" type="number" value="60000" min="1000" step="1000" />
+          </label>
+          <label>
+            <span>API Key（可选）</span>
+            <input name="aiApiKey" type="password" placeholder="留空时读取 .env" autocomplete="off" />
+            <small>只在本次调用时发送给主进程；不要写入源码或报告。</small>
+          </label>
+          <p class="muted">AI 解盘只发送命盘摘要、本地报告摘要、结构化证据和你的问题，不上传原始资料全文。</p>
+        </section>
+
+        <section class="history-block">
+          <div class="section-title">
+            <h2>历史记录</h2>
+            <button type="button" id="refreshHistoryBtn">刷新</button>
+          </div>
+          <label>
+            <span>搜索历史</span>
+            <input id="historySearch" placeholder="输入姓名、日期或关键词" />
+          </label>
+          <div id="historyList" class="history-list"></div>
+        </section>
+      </section>
+
+      <section class="result-panel" aria-label="分析结果">
+        <div class="result-toolbar">
+          <div>
+            <p class="eyebrow">分析结果</p>
+            <h2 id="resultTitle">等待输入</h2>
+          </div>
+          <span id="resultStatus">尚未生成</span>
+        </div>
+        <section class="chart-panel" aria-label="十二宫命盘">
+          <div class="chart-heading">
+            <div>
+              <p class="eyebrow">十二宫盘面</p>
+              <h2>命盘可视化</h2>
+            </div>
+            <div class="chart-legend">
+              <span class="legend-life">命宫</span>
+              <span class="legend-body">身宫</span>
+            </div>
+          </div>
+          <div id="chartBoard" class="chart-board">
+            <p class="muted">生成命盘后显示十二宫、地支、主星与辅星。</p>
+          </div>
+          <div class="advanced-grid" aria-label="进阶盘面">
+            <section id="relationBoard" class="advanced-block">
+              <h3>三方四正</h3>
+              <p class="muted">生成后显示命宫、身宫与官禄宫的联动宫位。</p>
+            </section>
+            <section id="fourTransformationsView" class="advanced-block">
+              <h3>四化</h3>
+              <p class="muted">生成后显示生年四化与自化线索。</p>
+            </section>
+            <section id="majorPeriodsView" class="advanced-block">
+              <h3>大限</h3>
+              <p class="muted">生成后显示阶段区间摘要。</p>
+            </section>
+          </div>
+          <div id="evidenceSources" class="evidence-sources">
+            <p class="muted">生成后显示本次解读调用的主要蒸馏依据。</p>
+          </div>
+        </section>
+        <article id="result" class="markdown-view">
+          <p>填写出生信息后生成命盘与分项解读。</p>
+        </article>
+        <section class="ai-panel" aria-label="AI 针对性解盘">
+          <div class="ai-heading">
+            <div>
+              <p class="eyebrow">AI 针对性解盘</p>
+              <h2>针对一个具体问题深入分析</h2>
+            </div>
+            <span id="aiStatus">需先生成命盘</span>
+          </div>
+          <label class="ai-question">
+            <span>你的问题</span>
+            <textarea id="aiQuestion" rows="3" placeholder="例如：我想重点看事业方向、财帛取舍或感情互动模式。"></textarea>
+          </label>
+          <div class="topic-shortcuts" aria-label="快捷问题">
+            <button type="button" class="topic-shortcut" data-question="事业与官禄宫的发展重点是什么？">事业</button>
+            <button type="button" class="topic-shortcut" data-question="财帛宫和资源使用有什么观察线索？">财帛</button>
+            <button type="button" class="topic-shortcut" data-question="感情与夫妻宫互动模式如何观察？">感情</button>
+            <button type="button" class="topic-shortcut" data-question="家庭、田宅和父母宫如何合看？">家庭</button>
+            <button type="button" class="topic-shortcut" data-question="健康与疾厄宫只从生活节律角度怎么解释？">健康</button>
+            <button type="button" class="topic-shortcut" data-question="流年倾向可以如何谨慎观察，哪些地方需要复核？">流年</button>
+          </div>
+          <div class="ai-actions">
+            <button type="button" id="aiAskBtn" class="primary">AI 解盘</button>
+            <button type="button" id="aiPreviewBtn">预览请求</button>
+            <p>仅发送命盘摘要、本地报告摘要、检索到的蒸馏依据和你的问题，不上传原始资料全文。</p>
+          </div>
+          <div id="aiResult" class="ai-result">
+            <p class="muted">生成命盘后，可在这里输入针对性问题。</p>
+          </div>
+        </section>
+      </section>
+    </main>
+    <script src="./renderer.js"></script>
+  </body>
+</html>
